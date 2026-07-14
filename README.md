@@ -1,4 +1,4 @@
-Predictia-4.0: Pipeline de IA para Manutenção Preditiva
+Pipeline de IA para Manutenção Preditiva
 
 
 
