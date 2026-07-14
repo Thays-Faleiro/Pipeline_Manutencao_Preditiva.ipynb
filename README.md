@@ -2,7 +2,7 @@ Predictia-4.0: Pipeline de IA para Manutenção Preditiva
 
 
 
-Este repositório contém a solução completa para o projeto de encerramento do Módulo 1 (Semana 14). O objetivo é construir e documentar um **Pipeline Preditivo fim-a-fim** aplicado à Indústria 4.0 para prever falhas mecânicas em um parque fabril monitorado por sensores.
+Este repositório contém a solução completa para o projeto de encerramento do curso SCTEC. O objetivo é construir e documentar um **Pipeline Preditivo fim-a-fim** aplicado à Indústria 4.0 para prever falhas mecânicas em um parque fabril monitorado por sensores.
 
 ---
 
