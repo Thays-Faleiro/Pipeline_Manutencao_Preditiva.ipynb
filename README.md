@@ -1,19 +1,17 @@
-# 🛠️ Predictia-4.0: Pipeline de IA para Manutenção Preditiva
+Predictia-4.0: Pipeline de IA para Manutenção Preditiva
 
-[![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
-[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Modelagem-orange.svg)](https://scikit-learn.org/)
-[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Classificação-green.svg)]()
+
 
 Este repositório contém a solução completa para o projeto de encerramento do Módulo 1 (Semana 14). O objetivo é construir e documentar um **Pipeline Preditivo fim-a-fim** aplicado à Indústria 4.0 para prever falhas mecânicas em um parque fabril monitorado por sensores.
 
 ---
 
-## 📌 O Problema
+O Problema
 Em linhas de produção modernas, paradas não planejadas devido a quebras mecânicas causam prejuízos financeiros massivos. A proposta do **Predictia-4.0** é analisar dados históricos de sensores para prever se uma máquina irá falhar (`falha_maquina = 1`) ou continuará operando normalmente (`falha_maquina = 0`).
 
 ---
 
-## ⚙️ Tecnologias e Técnicas Utilizadas
+Tecnologias e Técnicas Utilizadas
 
 *   **Linguagem:** Python 3
 *   **Manipulação de Dados:** `Pandas` & `Numpy`
@@ -24,7 +22,7 @@ Em linhas de produção modernas, paradas não planejadas devido a quebras mecâ
 
 ---
 
-## 📊 Estrutura do Pipeline (Etapas Técnicas)
+Estrutura do Pipeline (Etapas Técnicas)
 
 O projeto está dividido de forma explícita em 6 fases dentro do arquivo principal `Pipeline_Manutencao_Preditiva.ipynb`:
 
@@ -37,7 +35,7 @@ O projeto está dividido de forma explícita em 6 fases dentro do arquivo princi
 
 ---
 
-## 🏗️ Como Executar o Projeto
+Como Executar o Projeto
 
 ### 1. Clonar o Repositório
 ```bash
